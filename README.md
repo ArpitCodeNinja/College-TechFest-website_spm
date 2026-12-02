@@ -7,12 +7,14 @@
   Discover events, explore schedules, register for competitions, and stay updated!
 </p>
 
+
 <p align="center">
-  ![Project](https://img.shields.io/badge/Project-Team%20Project-blue)
-  ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
-  ![Domain](https://img.shields.io/badge/Domain-Web%20Development-purple)
-  ![Database](https://img.shields.io/badge/Database-MySQL-blue)
+  <img src="https://img.shields.io/badge/Project-Team%20Project-blue?style=for-the-badge" alt="Project">
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/Domain-Web%20Development-purple?style=for-the-badge" alt="Domain">
+  <img src="https://img.shields.io/badge/Database-MySQL-blue?style=for-the-badge" alt="Database">
 </p>
+
 
 ---
 
